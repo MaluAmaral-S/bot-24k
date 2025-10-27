@@ -1,0 +1,31 @@
+{
+  "semana": "2025-10-22",
+  "objetivos": {
+    "1428406084909011105": {
+      "Dinheiro Sujo": 192
+    },
+    "1428405830830526505": {
+      "Dinheiro Sujo": 192000
+    }
+  },
+  "progresso": {
+    "1234974898720342100": {
+      "roles": {
+        "1428405830830526505": {
+          "Dinheiro Sujo": 192000
+        }
+      }
+    }
+  },
+  "entregas": [],
+  "memberStatus": {},
+  "statusBoards": {
+    "concluido": {},
+    "pendente": {}
+  },
+  "panelMessages": {
+    "register": "1432052306458972391",
+    "meta": "1432052309046726840",
+    "farm": "1432052310053355692"
+  }
+}
